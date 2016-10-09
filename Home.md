@@ -3,6 +3,12 @@
 ## Aboult: Next mathematic expression calculator use shunting-yard algorithm and 
 ## 	implements finite state machine.
 
+### Technologies:
+*  Java 8.
+*  Gradle.
+*  Log4j.
+*  JUnit.
+
 ### Functionallity:
 1. Support positive and negative numbers.
 1. Support integer and fractional numbers.
