@@ -1,7 +1,6 @@
 # Calculator of mathematics expression (server side part).
 
-## Aboult: Next mathematic expression calculator use shunting-yard algorithm 
-## 	  and implements finite state machine.
+## Aboult: mathematic expression calculator uses shunting-yard algorithm and implements finite state machine.
 
 ### Technologies:
 *  Java 8.
